@@ -1,4 +1,6 @@
-# Diagrama de Fluxo
+# Projeto de Interface
+
+## Diagrama de Fluxo
 * Fluxograma de login
 
 ![Fluxograma1](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2023-2-e2-proj-int-t10-pmv-ads-2023-2-e2-projetopet/assets/85804740/3feaa95b-2b7e-41d7-9cb0-84f3837910fd)
@@ -20,7 +22,7 @@
 </br></br>
 
 
-# Wireframes
+## Wireframes
 
 - [Wireframes](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2023-2-e2-proj-int-t10-pmv-ads-2023-2-e2-projetopet/issues/8#issue-1909892419)
   
