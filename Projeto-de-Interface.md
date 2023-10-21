@@ -28,6 +28,21 @@
 
 ![Home page](https://github.com/ICEI-PUC-Minas-PMV-ADS/petshower/assets/129237610/c50bbb9f-eac0-48fb-be61-a013d16d7d53)
 
+![Cadastro](https://github.com/ICEI-PUC-Minas-PMV-ADS/petshower/assets/129237610/3edf772b-4d47-4f39-b768-3a0b47aa68be)
+
+![cadastro pet](https://github.com/ICEI-PUC-Minas-PMV-ADS/petshower/assets/129237610/428e8804-2d65-494d-b061-63ccb7154c1c)
+
+![Agendamentos](https://github.com/ICEI-PUC-Minas-PMV-ADS/petshower/assets/129237610/90cd25c2-43d9-4772-8b62-f9a0eb2f709c)
+
+![Agendamentos (2)](https://github.com/ICEI-PUC-Minas-PMV-ADS/petshower/assets/129237610/db27fa16-577a-4290-b779-979a585d7b35)
+
+![Meus Agendamentos](https://github.com/ICEI-PUC-Minas-PMV-ADS/petshower/assets/129237610/3f542afd-8ccd-4fa2-a846-498869aab228)
+
+![Sobre nós](https://github.com/ICEI-PUC-Minas-PMV-ADS/petshower/assets/129237610/6fc6dedc-cfc0-41a7-a11b-c43bfa76eb49)
+
+
+
+
 
 
   
