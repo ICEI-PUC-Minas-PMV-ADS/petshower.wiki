@@ -28,4 +28,6 @@
 
 ![Home page](https://github.com/ICEI-PUC-Minas-PMV-ADS/petshower/assets/129237610/c50bbb9f-eac0-48fb-be61-a013d16d7d53)
 
+file:///C:/Users/rafa2/Downloads/Simple%20Lined%20White%20Blog%20Landing%20Page%20Wireframe%20Website%20UI%20Prototype%20(1).pdf
+
   
