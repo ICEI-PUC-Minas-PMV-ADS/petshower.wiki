@@ -17,9 +17,9 @@ Os requisitos para realização dos testes de software são:
 |Critério de Êxito | O usuário é redirecionado para a página de sucesso de cadastro e os dados do usuário são armazenados corretamente no banco de dados. |
 </br>
 
- | **Caso de Teste** 	| **CT-02 - Agendamento de Banho** 	|
+ | **Caso de Teste** 	| **CT-02 - Confirmação de email** 	|
 |:---:	|:---:	|
-|	Requisito Associado 	|  O site deve permitir que os usuários agendem banhos para seus pets. |
-| Objetivo do Teste 	|  Verificar se o agendamento de banho está funcionando corretamente. |
-| Passos 	|  1) Acessar a página de agendamentos.</br> 2) Selecionar o banhista para o qual deseja agendar o banho.</br> 3) Escolher a data e horário desejados.</br> 4)Clicar no botão de agendar. </br> 5)Verificar se o usuário é redirecionado para a página de sucesso de agendamento. |
-|Critério de Êxito |O usuário é redirecionado para a página de sucesso de agendamento e o agendamento é registrado corretamente no sistema. |
+|	Requisito Associado 	|  O site deve solicitar a confirmação do email inserido  |
+| Objetivo do Teste 	|  Verificar se email esta confirmado |
+| Passos 	|  1) Acessar a página de login.</br> 2) Registrar as suas informações </br> 3) Confirmar os dados </br> 4)Clicar no hyperlink de confirmação. </br> 5)Após clicar o usuario é redirecionado para a primeira pagina. |
+|Critério de Êxito |O usuário é redirecionado para a página inicial e o email estará registrado no sistema. |
