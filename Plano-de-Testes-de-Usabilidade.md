@@ -25,7 +25,7 @@ Nesse sentido, os testes utilizarão usuários reais para realizar determinadas 
 | Caso de teste 02     |  CT 02 - Login                                                                 | 
 | ------- | ------------------------------------------------------------------------------------------------------------ | 
 | Objetivo do teste | Verificar se o a funcionalidade acessar sua conta está funcionando corretamente            | 
-| Ações esperadas |  1- acessar o site. 2-Logar com usuário e senha. 3- Acessar o site |
+| Ações esperadas |  1- acessar o site. 2-Preencher usuário e senha. 3- Confirmar as informações |
 | Critérios de êxito | Fazer o login corretamente                                                          |
 <br>
 
