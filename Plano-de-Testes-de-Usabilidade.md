@@ -31,9 +31,28 @@ Nesse sentido, os testes utilizarão usuários reais para realizar determinadas 
 
 | Caso de teste 03    |  CT 03 - Confirmação de Conta                                                                 | 
 | ------- | ------------------------------------------------------------------------------------------------------------ | 
-| Objetivo do teste | Verificar se o a funcionalidade agenda do pet está funcionando corretamente.    | 
+| Objetivo do teste | Verificar se o a funcionalidade de confirmação de conta está sendo realizada    | 
 | Ações esperadas | 1- acessar o site 2- registrar 3- clicar no link de confirmar conta |
-| Critérios de êxito | A agenda ira aparecer corretamente                                                        |
+| Critérios de êxito | Cliente estar validado no sistema                                                       |
 <br>
 
+| Caso de teste 04    |  CT 04 - Cadastro Tosador Banhista  (Conta ADMIN)                                                               | 
+| ------- | ------------------------------------------------------------------------------------------------------------ | 
+| Objetivo do teste | Adicionar um novo Tosador/Banhista    | 
+| Ações esperadas | 1- acessar o site 2- registrar/logar 3- Clicar em Tosador/Banhista 4- Registrar Tosador/Banhista |
+| Critérios de êxito | Aparecer na tabela ao lado o valor inserido no campo                                                       |
+<br>
 
+| Caso de teste 05    |  CT 04 - Cadastro Pet (Conta COMUM)                                                              | 
+| ------- | ------------------------------------------------------------------------------------------------------------ | 
+| Objetivo do teste | Adicionar um novo Pet    | 
+| Ações esperadas | 1- acessar o site 2- registrar/logar 3- Clicar em Pet 4- Registrar o Pet preenchendo os campos |
+| Critérios de êxito | Aparecer na tabela ao lado o valor inserido no campo                                                       |
+<br>
+
+| Caso de teste 05    |  CT 04 - Cadastro Agendamento (Conta COMUM)                                                              | 
+| ------- | ------------------------------------------------------------------------------------------------------------ | 
+| Objetivo do teste | Adicionar um novo Agendamento | 
+| Ações esperadas | 1- acessar o site 2- registrar/logar 3- Clicar em Agendamentos 4- Registrar o agendamento preenchendo os campos |
+| Critérios de êxito | Aparecer na tabela ao lado o valor inserido no campo                                                       |
+<br>
