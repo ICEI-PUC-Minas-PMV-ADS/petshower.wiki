@@ -20,7 +20,7 @@
 | Caso de teste 03    | CT 03 - Confirmar email
 |-------|-----------------------------------------------------------------------------------------------------------------|
 | Objetivo do teste | Verificar a usabilidade da funcionalidade de visualizar agenda.                            |
-|Resultado| ![image](https://github.com/ICEI-PUC-Minas-PMV-ADS/petshower/assets/85804740/f9ea4e44-98b9-4806-bed7-b9edf4eb1fbe)                                                                           |
+|Resultado| ![image](https://github.com/ICEI-PUC-Minas-PMV-ADS/petshower/assets/85804740/efee2a8f-617e-4653-8a09-15b91d67c2c4)                                                                            |
                                                                         
 
 <br>            
